@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dhahfl74-design.github.io/seo-web-portfolio/sitemap.xml
